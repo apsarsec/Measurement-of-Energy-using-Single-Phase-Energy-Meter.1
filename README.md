@@ -1,5 +1,5 @@
-## NAME: Chezian A
-## REG NO:212223030006
+## NAME: Mohamed apsar.S
+## REG NO:212223030022
 # Aim:
 To measure energy using Single Phase Energy Meter
 
